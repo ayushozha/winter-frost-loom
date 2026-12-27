@@ -1,0 +1,17 @@
+{
+  "name": "winter-frost-loom",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Guide three frost tips across a frozen lake. Find room for every amber crystal in eight small puzzles.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/frost-loom/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/frost-loom/ice.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py frost-loom"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
